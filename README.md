@@ -28,8 +28,8 @@ Reading on Kindle or print? Clone this repository to run, inspect, and copy ever
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/mazharrazmian/django-under-the-hood.git
+cd django-under-the-hood
 
 # 2. Create a virtual environment and install dependencies
 python3 -m venv .venv
