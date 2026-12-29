@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{% block title %}{{ STORE_NAME }}{% endblock %}</title>
+</head>
+<body>
+  <header data-region="{{ STORE_REGION }}">
+    <h1>{{ STORE_NAME }} ({{ STORE_REGION }})</h1>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

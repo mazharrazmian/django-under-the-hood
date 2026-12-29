@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexus-store"
+version = "1.0.0"
+description = "NexusStore E-Commerce Core — Companion repository for 'Django Under the Hood (Django 6.1 Edition)' by Mazhar Ali"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+    { name = "Mazhar Ali" },
+]
+dependencies = [
+    "Django>=6.1,<6.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["config*", "nexus_store*", "catalog*", "checkout*", "under_the_hood*"]

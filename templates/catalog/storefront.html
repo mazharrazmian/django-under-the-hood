@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load catalog_tags %}
+
+{% block title %}Catalog — {{ STORE_NAME }}{% endblock %}
+
+{% block content %}
+<p class="shipping-banner">{% region_shipping_banner %}</p>
+
+<section class="product-grid">
+  {% for product in products %}
+    {% partialdef product_card inline %}
+    <article class="product-card" data-sku="{{ product.sku }}">
+      <h2>{{ product.title }}</h2>
+      <p class="price">{{ product.price_cents|cents_to_money:product.currency }}</p>
+      {% stock_badge product %}
+    </article>
+    {% endpartialdef %}
+  {% empty %}
+    <p>No active products available.</p>
+  {% endfor %}
+</section>
+{% endblock %}
