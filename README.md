@@ -5,7 +5,7 @@
 ![Tests](https://img.shields.io/badge/Tests-43%20passing-2EA44F)
 ![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue)
 
-Official companion repository for ***Django Under the Hood: Deconstructing Framework Abstractions from Raw Python, SQL, and HTTP by Building the NexusStore E-Commerce Core*** by **Mazhar Ali**.
+Official companion repository for ***Django Under the Hood: Python Web Development & Framework Internals with Django 6.1 — Deconstructing WSGI, ASGI, the ORM, Migrations, and Async Architecture*** by **Mazhar Ali**.
 
 > **Philosophy — Deconstruct First, Abstract Second:** Every chapter takes a high-level Django 6.1 abstraction, strips it down to pure Python, SQL, or HTTP in [`under_the_hood/`](./under_the_hood), and then applies the production pattern inside the **NexusStore** e-commerce core.
 
